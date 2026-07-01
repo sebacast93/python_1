@@ -58,6 +58,7 @@ while True:
                 print("edad:", mascota[edad])
                 print("peso:", mascota[peso])
                 print("adulta:", mascota[adulta])
+                print("asd")
 
 
 
